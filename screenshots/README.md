@@ -1,0 +1,4 @@
+# Evidence inventory
+Screenshots reviewed during the lab cover VPC and subnet creation, IGW attachment, route table configuration, security group creation, EC2 deployment, Windows key ACL troubleshooting, SSH key loading, bastion access, initial incorrect subnet placement, replacement private instance details, private login, outbound HTTPS timeout, privilege elevation and nested session exits.
+
+Raw images are not yet published. Before upload, redact AWS account identifiers, public IP addresses, workstation usernames and unnecessary resource identifiers. Keep original and corrected deployment evidence clearly separated. Final saved route-table and applied SG evidence should be added when available.
